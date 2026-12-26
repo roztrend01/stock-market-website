@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roztrend01.github.io/stock-market-website/sitemap.xml
